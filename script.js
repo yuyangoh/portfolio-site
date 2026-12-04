@@ -101,7 +101,7 @@ const projects = {
         title: "photobook",
         year: "2022 ~",
         acknowledgements: "Instagram page", 
-        abstract: "I hope to be able to make an actual photobook soon.",
+        abstract: "I enjoy photography.",
         image: "p.png",
         linkURL: "https://www.instagram.com/mdmrmld/",
         linkTitle: "Visit page"
