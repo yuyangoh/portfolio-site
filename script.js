@@ -6,8 +6,8 @@ function openProject(projectId) {
 
     var x = document.getElementById("content1");
     var y = document.getElementById("overviewImg");
-    if (x.style.display === "none" && y.style.display === "block") {
-    x.style.display = "block";
+    if (x.style.display === "none" && y.style.display === "flex") {
+    x.style.display = "flex";
     y.style.display = "none";
     }
 
@@ -30,9 +30,9 @@ function openProject(projectId) {
 function closeAll() {
   var x = document.getElementById("content1");
   var y = document.getElementById("overviewImg");
-  if (x.style.display === "block" && y.style.display === "none") {
+  if (x.style.display === "flex" && y.style.display === "none") {
   x.style.display = "none";
-  y.style.display = "block";
+  y.style.display = "flex";
   }
 }
 

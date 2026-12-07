@@ -109,17 +109,17 @@ footer a {
 }
 
 #overviewImg img{
-   max-width: 65%;
+   max-width: 88%;
    height: auto;
 }
 
 #overviewImg {
-   align-items: center;
+   justify-content: right;
 }
 
 #content {
    grid-column: 2;
-   padding-right: 70px;
+   padding-right: 60px;
 }
 
 table {
