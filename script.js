@@ -127,7 +127,8 @@ const slideOrder = [
     "slide4",
     "slide5",
     "slide6",
-    "slide7"
+    "slide7",
+    "slide8"
 ];
 
 let currentSlide = 0;
