@@ -88,6 +88,16 @@ const projects = {
       },
   
   project6: {
+        title: "visual explorations",
+        year: "2023 ~",
+        acknowledgements: "School and personal work", 
+        abstract: "Art for expression and enjoyment.",
+        image: "ve.png",
+        linkURL: "https://yuyangoh.notion.site/Selected-works-432461c716ce80938a44f4c774201511?source=copy_link",
+        linkTitle: "View gallery"
+      },
+  
+  project7: {
         title: "video works",
         year: "2024 ~",
         acknowledgements: "Edited with Adobe Premiere Pro", 
@@ -97,7 +107,7 @@ const projects = {
         linkTitle: "Watch videos"
       },
   
-  project7: {
+  project8: {
         title: "photobook",
         year: "2022 ~",
         acknowledgements: "Instagram page", 
