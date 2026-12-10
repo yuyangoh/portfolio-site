@@ -164,11 +164,16 @@ const slides = {
   },
 
   slide6: {
+    image: "v_e.png",
+    link: "https://yuyangoh.notion.site/Selected-works-432461c716ce80938a44f4c774201511?source=copy_link"
+  },
+
+  slide7: {
     image: "v_s.png",
     link: "https://youtube.com/playlist?list=PLfJdLzewubAg&si=I-uc9jug8TRybpQ1"
   },
 
-  slide7: {
+  slide8: {
     image: "p_s.png",
     link: "https://www.instagram.com/mdmrmld/"
   },
